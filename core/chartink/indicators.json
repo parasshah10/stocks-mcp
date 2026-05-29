@@ -1,0 +1,3890 @@
+{
+  "number": {
+    "name": "Number",
+    "value": "number",
+    "has_offset": false,
+    "parameters": [
+      "20"
+    ]
+  },
+  "symbol": {
+    "name": "Symbol",
+    "value": "symbol",
+    "has_offset": false,
+    "parameters": []
+  },
+  "industry": {
+    "name": "Industry",
+    "value": "industry",
+    "has_offset": false,
+    "parameters": []
+  },
+  "sector": {
+    "name": "Sector",
+    "value": "sector",
+    "has_offset": false,
+    "parameters": []
+  },
+  "marketcapname": {
+    "name": "Marketcapname",
+    "value": "marketcapname",
+    "has_offset": false,
+    "parameters": []
+  },
+  "open": {
+    "name": "Open",
+    "value": "open",
+    "has_offset": true,
+    "parameters": []
+  },
+  "high": {
+    "name": "High",
+    "value": "high",
+    "has_offset": true,
+    "parameters": []
+  },
+  "low": {
+    "name": "Low",
+    "value": "low",
+    "has_offset": true,
+    "parameters": []
+  },
+  "close": {
+    "name": "Close",
+    "value": "close",
+    "has_offset": true,
+    "parameters": []
+  },
+  "volume": {
+    "name": "Volume",
+    "value": "volume",
+    "has_offset": true,
+    "parameters": []
+  },
+  "vwap": {
+    "name": "VWAP",
+    "value": "vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "fno_lot_size": {
+    "name": "FnO lot size",
+    "value": "fno_lot_size",
+    "has_offset": false,
+    "parameters": []
+  },
+  "hl2": {
+    "name": "HL2",
+    "value": "hl2",
+    "has_offset": true,
+    "parameters": []
+  },
+  "hlc3": {
+    "name": "HLC3",
+    "value": "hlc3",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ohlc4": {
+    "name": "OHLC4",
+    "value": "ohlc4",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buyer_initiated_trades": {
+    "name": "Buyer initiated trades",
+    "value": "buyer_initiated_trades",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buyer_initiated_trades_quantity": {
+    "name": "Buyer initiated trades quantity",
+    "value": "buyer_initiated_trades_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buyer_initiated_trades_avg_quantity": {
+    "name": "Buyer initiated trades average quantity",
+    "value": "buyer_initiated_trades_avg_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "seller_initiated_trades": {
+    "name": "Seller initiated trades",
+    "value": "seller_initiated_trades",
+    "has_offset": true,
+    "parameters": []
+  },
+  "seller_initiated_trades_quantity": {
+    "name": "Seller initiated trades quantity",
+    "value": "seller_initiated_trades_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "seller_initiated_trades_avg_quantity": {
+    "name": "Seller initiated trades average quantity",
+    "value": "seller_initiated_trades_avg_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buyer_initiated_trades_ratio": {
+    "name": "Buyer vs Seller initiated trades ratio",
+    "value": "buyer_initiated_trades_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buyer_initiated_trades_quantity_ratio": {
+    "name": "Buyer vs Seller initiated trades quantity ratio",
+    "value": "buyer_initiated_trades_quantity_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_trades_vwap": {
+    "name": "Buyer initiated trades VWAP",
+    "value": "buy_trades_vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sell_trades_vwap": {
+    "name": "Seller initiated trades VWAP",
+    "value": "sell_trades_vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "orders": {
+    "name": "Orders",
+    "value": "orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "orders_quantity": {
+    "name": "Orders Quantity",
+    "value": "orders_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_orders": {
+    "name": "Buy Orders",
+    "value": "buy_orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_orders_quantity": {
+    "name": "Buy Orders Quantity",
+    "value": "buy_orders_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sell_orders": {
+    "name": "Sell Orders",
+    "value": "sell_orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sell_orders_quantity": {
+    "name": "Sell Orders Quantity",
+    "value": "sell_orders_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_orders_ratio": {
+    "name": "Buy vs Sell orders ratio",
+    "value": "buy_orders_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_orders_quantity_ratio": {
+    "name": "Buy vs Sell orders quantity ratio",
+    "value": "buy_orders_quantity_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_buy_orders": {
+    "name": "Cancelled Buy Orders",
+    "value": "cancelled_buy_orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_sell_orders": {
+    "name": "Cancelled Sell Orders",
+    "value": "cancelled_sell_orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_sell_orders_quantity": {
+    "name": "Cancelled Sell Orders Quantity",
+    "value": "cancelled_sell_orders_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_orders": {
+    "name": "Total Cancelled orders",
+    "value": "cancelled_orders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_orders_quantity": {
+    "name": "Total Cancelled orders quantity",
+    "value": "cancelled_orders_quantity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_orders_ratio": {
+    "name": "Cancelled orders ratio",
+    "value": "cancelled_orders_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_orders_quantity_ratio": {
+    "name": "Cancelled orders quantity ratio",
+    "value": "cancelled_orders_quantity_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "buy_orders_vwap": {
+    "name": "Buy Orders Vwap",
+    "value": "buy_orders_vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sell_orders_vwap": {
+    "name": "Sell Orders Vwap",
+    "value": "sell_orders_vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "orders_vwap": {
+    "name": "Orders Vwap",
+    "value": "orders_vwap",
+    "has_offset": true,
+    "parameters": []
+  },
+  "groupcount": {
+    "name": "GroupCount (total rows in a group)",
+    "value": "groupcount",
+    "has_offset": false,
+    "parameters": []
+  },
+  "grouplow": {
+    "name": "GroupLow (min of the group)",
+    "value": "grouplow",
+    "has_offset": false,
+    "parameters": []
+  },
+  "grouphigh": {
+    "name": "GroupHigh (max of the group)",
+    "value": "grouphigh",
+    "has_offset": false,
+    "parameters": []
+  },
+  "groupavg": {
+    "name": "GroupAvg (avg of the group)",
+    "value": "groupavg",
+    "has_offset": false,
+    "parameters": []
+  },
+  "groupsum": {
+    "name": "GroupSum (sum of the group)",
+    "value": "groupsum",
+    "has_offset": false,
+    "parameters": []
+  },
+  "brackets": {
+    "name": "Bracket (value)",
+    "value": "brackets",
+    "has_offset": false,
+    "parameters": []
+  },
+  "min": {
+    "name": "Min(duration, value)",
+    "value": "min",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "max": {
+    "name": "Max(duration, value)",
+    "value": "max",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "greatest": {
+    "name": "Greatest (fields..)",
+    "value": "greatest",
+    "has_offset": false,
+    "parameters": []
+  },
+  "least": {
+    "name": "Least (fields..)",
+    "value": "least",
+    "has_offset": false,
+    "parameters": []
+  },
+  "count": {
+    "name": "Count(duration, filter)",
+    "value": "count",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "countstreak": {
+    "name": "Countstreak(duration, filter)",
+    "value": "countstreak",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "abs": {
+    "name": "Abs(value)",
+    "value": "abs",
+    "has_offset": false,
+    "parameters": []
+  },
+  "ceil": {
+    "name": "Ceil(value)",
+    "value": "ceil",
+    "has_offset": false,
+    "parameters": []
+  },
+  "floor": {
+    "name": "Floor(value)",
+    "value": "floor",
+    "has_offset": false,
+    "parameters": []
+  },
+  "round": {
+    "name": "Round(value)",
+    "value": "round",
+    "has_offset": false,
+    "parameters": []
+  },
+  "square": {
+    "name": "Square(value)",
+    "value": "square",
+    "has_offset": false,
+    "parameters": []
+  },
+  "square_root": {
+    "name": "Square root(value)",
+    "value": "square_root",
+    "has_offset": false,
+    "parameters": []
+  },
+  "log": {
+    "name": "Log(value)",
+    "value": "log",
+    "has_offset": false,
+    "parameters": []
+  },
+  "log10": {
+    "name": "Log10(value)",
+    "value": "log10",
+    "has_offset": false,
+    "parameters": []
+  },
+  "pivot_point": {
+    "name": "Pivot point",
+    "value": "pivot_point",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pivot_point_r1": {
+    "name": "Pivot point R1",
+    "value": "pivot_point_r1",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pivot_point_r2": {
+    "name": "Pivot point R2",
+    "value": "pivot_point_r2",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pivot_point_s1": {
+    "name": "Pivot point S1",
+    "value": "pivot_point_s1",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pivot_point_s2": {
+    "name": "Pivot point S2",
+    "value": "pivot_point_s2",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sma": {
+    "name": "Sma(Simple)",
+    "value": "sma",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "ema": {
+    "name": "Ema(Exponential)",
+    "value": "ema",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "wma": {
+    "name": "Wma(Weighted)",
+    "value": "wma",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "tma": {
+    "name": "Tma(Triangular)",
+    "value": "tma",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "rma": {
+    "name": "Rma(Rolling Moving Average)",
+    "value": "rma",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "tema": {
+    "name": "Tema(Triple EMA)",
+    "value": "tema",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "hma": {
+    "name": "Hma(Hull moving average)",
+    "value": "hma",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "vwma": {
+    "name": "Vwma(Volume-weighted avg)",
+    "value": "vwma",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "stddva": {
+    "name": "Std(Standard Deviation)",
+    "value": "stddva",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "sum": {
+    "name": "Sum(total for the given period)",
+    "value": "sum",
+    "has_offset": true,
+    "parameters": [
+      "close",
+      "20"
+    ]
+  },
+  "parabolic_sar": {
+    "name": "Parabolic Sar",
+    "value": "parabolic_sar",
+    "has_offset": true,
+    "parameters": [
+      "0.02",
+      "0.02",
+      "0.2"
+    ]
+  },
+  "upper_bb": {
+    "name": "Upper Bollinger band",
+    "value": "upper_bb",
+    "has_offset": true,
+    "parameters": [
+      "20",
+      "2"
+    ]
+  },
+  "lower_bb": {
+    "name": "Lower Bollinger band",
+    "value": "lower_bb",
+    "has_offset": true,
+    "parameters": [
+      "20",
+      "2"
+    ]
+  },
+  "supertrend": {
+    "name": "Supertrend",
+    "value": "supertrend",
+    "has_offset": true,
+    "parameters": [
+      "7",
+      "3"
+    ]
+  },
+  "ichimoku_base": {
+    "name": "Ichimoku Base Line",
+    "value": "ichimoku_base",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "ichimoku_conversion": {
+    "name": "Ichimoku Conversion Line",
+    "value": "ichimoku_conversion",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "ichimoku_span_a": {
+    "name": "Ichimoku Span A",
+    "value": "ichimoku_span_a",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "ichimoku_span_b": {
+    "name": "Ichimoku Span B",
+    "value": "ichimoku_span_b",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "ichimoku_cloud_top": {
+    "name": "Ichimoku Cloud Top",
+    "value": "ichimoku_cloud_top",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "ichimoku_cloud_bottom": {
+    "name": "Ichimoku Cloud Bottom",
+    "value": "ichimoku_cloud_bottom",
+    "has_offset": true,
+    "parameters": [
+      "9",
+      "26",
+      "52"
+    ]
+  },
+  "accdist": {
+    "name": "AccDist (Accumulation/Distribution)",
+    "value": "accdist",
+    "has_offset": true,
+    "parameters": []
+  },
+  "rsi": {
+    "name": "Rsi (Relative)",
+    "value": "rsi",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "stochrsi": {
+    "name": "StochRsi",
+    "value": "stochrsi",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "cci": {
+    "name": "Cci",
+    "value": "cci",
+    "has_offset": true,
+    "parameters": [
+      "20"
+    ]
+  },
+  "cmf": {
+    "name": "Cmf",
+    "value": "cmf",
+    "has_offset": true,
+    "parameters": [
+      "21"
+    ]
+  },
+  "mfi": {
+    "name": "MFi",
+    "value": "mfi",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "obv": {
+    "name": "OBV(On Balance Volume)",
+    "value": "obv",
+    "has_offset": true,
+    "parameters": []
+  },
+  "williamsr": {
+    "name": "Williams %R",
+    "value": "williamsr",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "iii": {
+    "name": "Intraday Intensity",
+    "value": "iii",
+    "has_offset": true,
+    "parameters": []
+  },
+  "force_index": {
+    "name": "Force Index",
+    "value": "force_index",
+    "has_offset": true,
+    "parameters": [
+      "13"
+    ]
+  },
+  "stc": {
+    "name": "Stc(Schaff Trend Cycle)",
+    "value": "stc",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "23",
+      "50",
+      "0.5"
+    ]
+  },
+  "macd_line": {
+    "name": "Macd Line",
+    "value": "macd_line",
+    "has_offset": true,
+    "parameters": [
+      "26",
+      "12",
+      "9"
+    ]
+  },
+  "macd_signal": {
+    "name": "Macd Signal",
+    "value": "macd_signal",
+    "has_offset": true,
+    "parameters": [
+      "26",
+      "12",
+      "9"
+    ]
+  },
+  "macd_histogram": {
+    "name": "Macd Histogram",
+    "value": "macd_histogram",
+    "has_offset": true,
+    "parameters": [
+      "26",
+      "12",
+      "9"
+    ]
+  },
+  "adx": {
+    "name": "ADX",
+    "value": "adx",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "adx_di_positive": {
+    "name": "ADX DI Positive",
+    "value": "adx_di_positive",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "adx_di_negative": {
+    "name": "ADX DI Negative",
+    "value": "adx_di_negative",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "true_range": {
+    "name": "True Range",
+    "value": "true_range",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "avg_true_range": {
+    "name": "Avg True Range(ATR)",
+    "value": "avg_true_range",
+    "has_offset": true,
+    "parameters": [
+      "14"
+    ]
+  },
+  "aroon_up": {
+    "name": "Aroon Up",
+    "value": "aroon_up",
+    "has_offset": true,
+    "parameters": [
+      "25"
+    ]
+  },
+  "aroon_down": {
+    "name": "Aroon Down",
+    "value": "aroon_down",
+    "has_offset": true,
+    "parameters": [
+      "25"
+    ]
+  },
+  "aroon_osc": {
+    "name": "Aroon Osc",
+    "value": "aroon_osc",
+    "has_offset": true,
+    "parameters": [
+      "25"
+    ]
+  },
+  "stoch": {
+    "name": "Stochastic",
+    "value": "stoch",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "3",
+      "3"
+    ]
+  },
+  "smi": {
+    "name": "Smi %K (Stochastic Momentum Index)",
+    "value": "smi",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "3",
+      "3"
+    ]
+  },
+  "wavetrend": {
+    "name": "WaveTrend",
+    "value": "wavetrend",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "21",
+      "4"
+    ]
+  },
+  "wavetrend_trigger": {
+    "name": "WaveTrend Trigger",
+    "value": "wavetrend_trigger",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "21",
+      "4"
+    ]
+  },
+  "wavetrend_momentum": {
+    "name": "WaveTrend Momentum",
+    "value": "wavetrend_momentum",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "21",
+      "4"
+    ]
+  },
+  "gross_sales": {
+    "name": "Gross sales",
+    "value": "gross_sales",
+    "has_offset": true,
+    "parameters": []
+  },
+  "excise_duty": {
+    "name": "Excise duty",
+    "value": "excise_duty",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_sales": {
+    "name": "Net sales",
+    "value": "net_sales",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_operating_income": {
+    "name": "Other operating income",
+    "value": "other_operating_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_income": {
+    "name": "Other income",
+    "value": "other_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_misc_income": {
+    "name": "Other misc income",
+    "value": "other_misc_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gain_on_forex_transaction": {
+    "name": "Gain on forex transaction",
+    "value": "gain_on_forex_transaction",
+    "has_offset": true,
+    "parameters": []
+  },
+  "provisions_written_back": {
+    "name": "Provisions written back",
+    "value": "provisions_written_back",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_on_investment": {
+    "name": "Interest on investment",
+    "value": "interest_on_investment",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_interest": {
+    "name": "Other interest",
+    "value": "other_interest",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_income": {
+    "name": "Total income",
+    "value": "total_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "raw_materials": {
+    "name": "Raw materials",
+    "value": "raw_materials",
+    "has_offset": true,
+    "parameters": []
+  },
+  "employee_cost": {
+    "name": "Employee cost",
+    "value": "employee_cost",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_manufacturing_expenses": {
+    "name": "Other manufacturing expenses",
+    "value": "other_manufacturing_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "purchase_of_finished_goods": {
+    "name": "Purchase of finished goods",
+    "value": "purchase_of_finished_goods",
+    "has_offset": true,
+    "parameters": []
+  },
+  "stock_adjustements": {
+    "name": "Stock adjustements",
+    "value": "stock_adjustements",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loss_on_forex_transaction": {
+    "name": "Loss on forex transaction",
+    "value": "loss_on_forex_transaction",
+    "has_offset": true,
+    "parameters": []
+  },
+  "packaging_cost": {
+    "name": "Packaging cost",
+    "value": "packaging_cost",
+    "has_offset": true,
+    "parameters": []
+  },
+  "freight_charges": {
+    "name": "Freight charges",
+    "value": "freight_charges",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest": {
+    "name": "Interest",
+    "value": "interest",
+    "has_offset": true,
+    "parameters": []
+  },
+  "misc_expenses": {
+    "name": "Misc expenses",
+    "value": "misc_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "depreciation": {
+    "name": "Depreciation",
+    "value": "depreciation",
+    "has_offset": true,
+    "parameters": []
+  },
+  "minority_interest_before_tax": {
+    "name": "Minority interest before tax",
+    "value": "minority_interest_before_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "minority_interest_after_tax": {
+    "name": "Minority interest after tax",
+    "value": "minority_interest_after_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_loss_of_associate_company": {
+    "name": "Profit loss of associate company",
+    "value": "profit_loss_of_associate_company",
+    "has_offset": true,
+    "parameters": []
+  },
+  "tax": {
+    "name": "Tax",
+    "value": "tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "fringe_benefit_tax": {
+    "name": "Fringe benefit tax",
+    "value": "fringe_benefit_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "deferred_tax": {
+    "name": "Deferred tax",
+    "value": "deferred_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "Extraordinary_Items": {
+    "name": "Extraordinary items",
+    "value": "Extraordinary_Items",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loss_gain_in_forex": {
+    "name": "Loss gain in forex",
+    "value": "loss_gain_in_forex",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_before_tax": {
+    "name": "Profit before tax",
+    "value": "profit_before_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "minium_alternate_tax": {
+    "name": "Minium alternate tax",
+    "value": "minium_alternate_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_tax": {
+    "name": "Other tax",
+    "value": "other_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_on_sale_of_assets": {
+    "name": "Profit on sale of assets",
+    "value": "profit_on_sale_of_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_on_sale_of_investments": {
+    "name": "Profit on sale of investments",
+    "value": "profit_on_sale_of_investments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "income_relating_to_prior_years": {
+    "name": "Income relating to prior years",
+    "value": "income_relating_to_prior_years",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loss_on_sale_of_assets": {
+    "name": "Loss on sale of assets",
+    "value": "loss_on_sale_of_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loss_on_sale_of_investments": {
+    "name": "Loss on sale of investments",
+    "value": "loss_on_sale_of_investments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "expenses_relating_to_prior_years": {
+    "name": "Expenses relating to prior years",
+    "value": "expenses_relating_to_prior_years",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loss_on_cancellation_of_foreign_exchange": {
+    "name": "Loss on cancellation of foreign exchange",
+    "value": "loss_on_cancellation_of_foreign_exchange",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_extraordinary_income": {
+    "name": "Other extraordinary income",
+    "value": "other_extraordinary_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_extraordinary_expenses": {
+    "name": "Other extraordinary expenses",
+    "value": "other_extraordinary_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "adjustment_below_net_profit": {
+    "name": "Adjustment below net profit",
+    "value": "adjustment_below_net_profit",
+    "has_offset": true,
+    "parameters": []
+  },
+  "appropriations": {
+    "name": "Appropriations",
+    "value": "appropriations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "statutory_appropriations": {
+    "name": "Statutory appropriations",
+    "value": "statutory_appropriations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pnl_balance_brought_forward": {
+    "name": "Pnl balance brought forward",
+    "value": "pnl_balance_brought_forward",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pnl_balance_carried_down": {
+    "name": "Pnl balance carried down",
+    "value": "pnl_balance_carried_down",
+    "has_offset": true,
+    "parameters": []
+  },
+  "business_per_employee_in_rs_cr": {
+    "name": "Business per employee in rs cr",
+    "value": "business_per_employee_in_rs_cr",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_per_employee_in_rs_cr": {
+    "name": "Profit per employee in rs cr",
+    "value": "profit_per_employee_in_rs_cr",
+    "has_offset": true,
+    "parameters": []
+  },
+  "depreciation_prov_written_back_for_prev_year": {
+    "name": "Depreciation prov written back for prev year",
+    "value": "depreciation_prov_written_back_for_prev_year",
+    "has_offset": true,
+    "parameters": []
+  },
+  "depreciation_on_revalued_fixed_assets": {
+    "name": "Depreciation on revalued fixed assets",
+    "value": "depreciation_on_revalued_fixed_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gain_on_cancellation_of_foreign_exchange": {
+    "name": "Gain on cancellation of foreign exchange",
+    "value": "gain_on_cancellation_of_foreign_exchange",
+    "has_offset": true,
+    "parameters": []
+  },
+  "vrs_adjustment": {
+    "name": "Vrs adjustment",
+    "value": "vrs_adjustment",
+    "has_offset": true,
+    "parameters": []
+  },
+  "less_pre_ooperative_expenses_capitalised": {
+    "name": "Less pre ooperative expenses capitalised",
+    "value": "less_pre_ooperative_expenses_capitalised",
+    "has_offset": true,
+    "parameters": []
+  },
+  "expenditure": {
+    "name": "Expenditure",
+    "value": "expenditure",
+    "has_offset": true,
+    "parameters": []
+  },
+  "service_tax": {
+    "name": "Service tax",
+    "value": "service_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "exceptional_income": {
+    "name": "Exceptional income",
+    "value": "exceptional_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "exceptional_expenses": {
+    "name": "Exceptional expenses",
+    "value": "exceptional_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "exceptional_item": {
+    "name": "Exceptional item",
+    "value": "exceptional_item",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_disbursed_in_rs_crs": {
+    "name": "Loans disbursed in rs crs",
+    "value": "loans_disbursed_in_rs_crs",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_sanctioned_approved_in_rs_crs": {
+    "name": "Loans sanctioned approved in rs crs",
+    "value": "loans_sanctioned_approved_in_rs_crs",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loan_book_in_rs_crs": {
+    "name": "Loan book in rs crs",
+    "value": "loan_book_in_rs_crs",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_interest_income": {
+    "name": "Net interest income",
+    "value": "net_interest_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_expenses": {
+    "name": "Operating expenses",
+    "value": "operating_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_tax": {
+    "name": "Dividend tax",
+    "value": "dividend_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "Impairment_of_Assets": {
+    "name": "Impairment of assets",
+    "value": "Impairment_of_Assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "extraordinary_items_before_tax": {
+    "name": "Extraordinary items before tax",
+    "value": "extraordinary_items_before_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "advances": {
+    "name": "Advances",
+    "value": "advances",
+    "has_offset": true,
+    "parameters": []
+  },
+  "contingent_liabilities": {
+    "name": "Contingent liabilities",
+    "value": "contingent_liabilities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "fixed_assets": {
+    "name": "Fixed assets",
+    "value": "fixed_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "investments": {
+    "name": "Investments",
+    "value": "investments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans": {
+    "name": "Loans",
+    "value": "loans",
+    "has_offset": true,
+    "parameters": []
+  },
+  "miscellaneous_expenses_not_writtten_off": {
+    "name": "Miscellaneous expenses not writtten off",
+    "value": "miscellaneous_expenses_not_writtten_off",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_working_capital_incl_net_deferred_tax_adjustments": {
+    "name": "Net working capital incl net deferred tax adjustments",
+    "value": "net_working_capital_incl_net_deferred_tax_adjustments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "reserves_total": {
+    "name": "Reserves",
+    "value": "reserves_total",
+    "has_offset": true,
+    "parameters": []
+  },
+  "share_capital": {
+    "name": "Share capital",
+    "value": "share_capital",
+    "has_offset": true,
+    "parameters": []
+  },
+  "secured_loans": {
+    "name": "Secured loans",
+    "value": "secured_loans",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_current_assets_incl_deferred_tax_asset": {
+    "name": "Total current assets incl deferred tax asset",
+    "value": "total_current_assets_incl_deferred_tax_asset",
+    "has_offset": true,
+    "parameters": []
+  },
+  "inventories": {
+    "name": "Inventories",
+    "value": "inventories",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sundry_debtors": {
+    "name": "Sundry debtors",
+    "value": "sundry_debtors",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_and_bank_balance": {
+    "name": "Cash and bank balance",
+    "value": "cash_and_bank_balance",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_and_advances_incl_deferred_tax_asset": {
+    "name": "Loans and advances incl deferred tax asset",
+    "value": "loans_and_advances_incl_deferred_tax_asset",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_current_liabilities_incl_deferred_tax_liability": {
+    "name": "Total current liabilities incl deferred tax liability",
+    "value": "total_current_liabilities_incl_deferred_tax_liability",
+    "has_offset": true,
+    "parameters": []
+  },
+  "unsecured_loans": {
+    "name": "Unsecured loans",
+    "value": "unsecured_loans",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_assets": {
+    "name": "Total assets",
+    "value": "total_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_liabilities": {
+    "name": "Total liabilities",
+    "value": "total_liabilities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "minority_interest": {
+    "name": "Minority interest",
+    "value": "minority_interest",
+    "has_offset": true,
+    "parameters": []
+  },
+  "accumulated_depreciation": {
+    "name": "Accumulated depreciation",
+    "value": "accumulated_depreciation",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_capital_work_in_progress": {
+    "name": "Total capital work in progress",
+    "value": "total_capital_work_in_progress",
+    "has_offset": true,
+    "parameters": []
+  },
+  "deferred_credit": {
+    "name": "Deferred credit",
+    "value": "deferred_credit",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_gross_block": {
+    "name": "Total gross block",
+    "value": "total_gross_block",
+    "has_offset": true,
+    "parameters": []
+  },
+  "lease_adjustment": {
+    "name": "Lease adjustment",
+    "value": "lease_adjustment",
+    "has_offset": true,
+    "parameters": []
+  },
+  "security_deposits": {
+    "name": "Security deposits",
+    "value": "security_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_with_rbi": {
+    "name": "Cash with rbi",
+    "value": "cash_with_rbi",
+    "has_offset": true,
+    "parameters": []
+  },
+  "deferred_tax_assets": {
+    "name": "Deferred tax assets",
+    "value": "deferred_tax_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "deferred_tax_liability": {
+    "name": "Deferred tax liability",
+    "value": "deferred_tax_liability",
+    "has_offset": true,
+    "parameters": []
+  },
+  "balance_at_bank_and_call_money": {
+    "name": "Balance at bank and call money",
+    "value": "balance_at_bank_and_call_money",
+    "has_offset": true,
+    "parameters": []
+  },
+  "provisions": {
+    "name": "Provisions",
+    "value": "provisions",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_in_hand_or_others": {
+    "name": "Cash in hand or others",
+    "value": "cash_in_hand_or_others",
+    "has_offset": true,
+    "parameters": []
+  },
+  "current_liabilities_incl_deferred_tax_liability": {
+    "name": "Current liabilities incl deferred tax liability",
+    "value": "current_liabilities_incl_deferred_tax_liability",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bills_for_collection": {
+    "name": "Bills for collection",
+    "value": "bills_for_collection",
+    "has_offset": true,
+    "parameters": []
+  },
+  "equity_share_warrants": {
+    "name": "Equity share warrants",
+    "value": "equity_share_warrants",
+    "has_offset": true,
+    "parameters": []
+  },
+  "equity_application_money": {
+    "name": "Equity application money",
+    "value": "equity_application_money",
+    "has_offset": true,
+    "parameters": []
+  },
+  "policy_holders_fund": {
+    "name": "Policy holders fund",
+    "value": "policy_holders_fund",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_liabilities": {
+    "name": "Other liabilities",
+    "value": "other_liabilities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_assets": {
+    "name": "Other assets",
+    "value": "other_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "debenture_redemption_reserve_in_rs_cr": {
+    "name": "Debenture redemption reserve in rs cr",
+    "value": "debenture_redemption_reserve_in_rs_cr",
+    "has_offset": true,
+    "parameters": []
+  },
+  "paid_up_debt_capital_in_rs_cr": {
+    "name": "Paid up debt capital in rs cr",
+    "value": "paid_up_debt_capital_in_rs_cr",
+    "has_offset": true,
+    "parameters": []
+  },
+  "face_value": {
+    "name": "Face value",
+    "value": "face_value",
+    "has_offset": true,
+    "parameters": []
+  },
+  "eps_after_extraordinary_items_basic": {
+    "name": "Eps after extraordinary items basic",
+    "value": "eps_after_extraordinary_items_basic",
+    "has_offset": true,
+    "parameters": []
+  },
+  "eps_after_extraordinary_items_diluted": {
+    "name": "Eps after extraordinary items diluted",
+    "value": "eps_after_extraordinary_items_diluted",
+    "has_offset": true,
+    "parameters": []
+  },
+  "book_value": {
+    "name": "Book value",
+    "value": "book_value",
+    "has_offset": true,
+    "parameters": []
+  },
+  "public_shareholding": {
+    "name": "Public shareholding",
+    "value": "public_shareholding",
+    "has_offset": true,
+    "parameters": []
+  },
+  "public_shareholding_percentage": {
+    "name": "Public shareholding percentage",
+    "value": "public_shareholding_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "percentage_of_shares_held_by_goi": {
+    "name": "Percentage of shares held by goi",
+    "value": "percentage_of_shares_held_by_goi",
+    "has_offset": true,
+    "parameters": []
+  },
+  "capital_adequacy_ratio": {
+    "name": "Capital adequacy ratio",
+    "value": "capital_adequacy_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "tier_i_capital": {
+    "name": "Tier I capital",
+    "value": "tier_i_capital",
+    "has_offset": true,
+    "parameters": []
+  },
+  "tier_ii_capital": {
+    "name": "Tier ii capital",
+    "value": "tier_ii_capital",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gross_non_performing_assets": {
+    "name": "Gross non performing assets",
+    "value": "gross_non_performing_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_non_performing_assets": {
+    "name": "Net non performing assets",
+    "value": "net_non_performing_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "percentage_gross_non_performing_assets": {
+    "name": "Percentage gross non performing assets",
+    "value": "percentage_gross_non_performing_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "percentage_net_non_performing_assets": {
+    "name": "Percentage net non performing assets",
+    "value": "percentage_net_non_performing_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "return_on_assets_annualised": {
+    "name": "Return on assets annualised",
+    "value": "return_on_assets_annualised",
+    "has_offset": true,
+    "parameters": []
+  },
+  "encumbered_number_of_shares": {
+    "name": "Encumbered number of shares",
+    "value": "encumbered_number_of_shares",
+    "has_offset": true,
+    "parameters": []
+  },
+  "encumbered_percentage_in_total_promoters_holding": {
+    "name": "Encumbered percentage in total promoters holding",
+    "value": "encumbered_percentage_in_total_promoters_holding",
+    "has_offset": true,
+    "parameters": []
+  },
+  "encumbered_percentage_in_total_equity": {
+    "name": "Encumbered percentage in total equity",
+    "value": "encumbered_percentage_in_total_equity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_encumbered_number_of_shares": {
+    "name": "Non encumbered number of shares",
+    "value": "non_encumbered_number_of_shares",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_encumbered_percentage_in_total_promoters_holding": {
+    "name": "Non encumbered percentage in total promoters holding",
+    "value": "non_encumbered_percentage_in_total_promoters_holding",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_encumbered_percentage_in_total_equity": {
+    "name": "Non encumbered percentage in total equity",
+    "value": "non_encumbered_percentage_in_total_equity",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_per_share_rupees": {
+    "name": "Dividend per share rupees",
+    "value": "dividend_per_share_rupees",
+    "has_offset": true,
+    "parameters": []
+  },
+  "return_on_assets": {
+    "name": "Return on assets",
+    "value": "return_on_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_interest_margin_percentage": {
+    "name": "Net interest margin percentage",
+    "value": "net_interest_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "current_deposits": {
+    "name": "Current deposits",
+    "value": "current_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "saving_deposits": {
+    "name": "Saving deposits",
+    "value": "saving_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "term_deposits": {
+    "name": "Term deposits",
+    "value": "term_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_deposits": {
+    "name": "Total deposits",
+    "value": "total_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_advances": {
+    "name": "Total advances",
+    "value": "total_advances",
+    "has_offset": true,
+    "parameters": []
+  },
+  "provision_coverage_ratio_percentage": {
+    "name": "Provision coverage ratio percentage",
+    "value": "provision_coverage_ratio_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "casa_ratio_percentage": {
+    "name": "Casa ratio percentage",
+    "value": "casa_ratio_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "number_of_branches": {
+    "name": "Number of branches",
+    "value": "number_of_branches",
+    "has_offset": true,
+    "parameters": []
+  },
+  "number_of_atms": {
+    "name": "Number of atms",
+    "value": "number_of_atms",
+    "has_offset": true,
+    "parameters": []
+  },
+  "number_of_employees": {
+    "name": "Number of employees",
+    "value": "number_of_employees",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_percentage": {
+    "name": "Dividend percentage",
+    "value": "dividend_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "percentage_net_non_performing_assets_to_net_advance": {
+    "name": "Percentage net non performing assets to net advance",
+    "value": "percentage_net_non_performing_assets_to_net_advance",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_income_percentage_average_working_fund": {
+    "name": "Interest income percentage average working fund",
+    "value": "interest_income_percentage_average_working_fund",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_interest_income_percentage_average_working_fund": {
+    "name": "Non interest income percentage average working fund",
+    "value": "non_interest_income_percentage_average_working_fund",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_profit_percentage_average_working_fund": {
+    "name": "Operating profit percentage average working fund",
+    "value": "operating_profit_percentage_average_working_fund",
+    "has_offset": true,
+    "parameters": []
+  },
+  "prior_year_dividend_paid": {
+    "name": "Prior year dividend paid",
+    "value": "prior_year_dividend_paid",
+    "has_offset": true,
+    "parameters": []
+  },
+  "equity_dividend": {
+    "name": "Equity dividend",
+    "value": "equity_dividend",
+    "has_offset": true,
+    "parameters": []
+  },
+  "preference_dividend": {
+    "name": "Preference dividend",
+    "value": "preference_dividend",
+    "has_offset": true,
+    "parameters": []
+  },
+  "debt_equity_ratio": {
+    "name": "Debt equity ratio",
+    "value": "debt_equity_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "long_term_debt_equity_ratio": {
+    "name": "Long term debt equity ratio",
+    "value": "long_term_debt_equity_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "current_ratio": {
+    "name": "Current ratio",
+    "value": "current_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "fixed_assets_turnover_ratio": {
+    "name": "Fixed assets turnover ratio",
+    "value": "fixed_assets_turnover_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "inventory_turnover_ratio": {
+    "name": "Inventory turnover ratio",
+    "value": "inventory_turnover_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "debtors_turnover_ratio": {
+    "name": "Debtors turnover ratio",
+    "value": "debtors_turnover_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_cover": {
+    "name": "Interest cover",
+    "value": "interest_cover",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_profit_margin_percentage": {
+    "name": "Operating profit margin percentage",
+    "value": "operating_profit_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_before_interest_and_tax_margin_percentage": {
+    "name": "Profit before interest and tax margin percentage",
+    "value": "profit_before_interest_and_tax_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gross_profit_margin_percentage": {
+    "name": "Gross profit margin percentage",
+    "value": "gross_profit_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_profit_margin_percentage": {
+    "name": "Cash profit margin percentage",
+    "value": "cash_profit_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ajdusted_net_profit_margin_percentage": {
+    "name": "Ajdusted net profit margin percentage",
+    "value": "ajdusted_net_profit_margin_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "return_on_capital_employed_percentage": {
+    "name": "Return on capital employed percentage",
+    "value": "return_on_capital_employed_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "return_on_net_worth_percentage": {
+    "name": "Return on net worth percentage",
+    "value": "return_on_net_worth_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "credit_deposit_ratio": {
+    "name": "Credit deposit ratio",
+    "value": "credit_deposit_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "investment_deposit_ratio": {
+    "name": "Investment deposit ratio",
+    "value": "investment_deposit_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_deposit_ratio": {
+    "name": "Cash deposit ratio",
+    "value": "cash_deposit_ratio",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_expended_to_interest_earned": {
+    "name": "Interest expended to interest earned",
+    "value": "interest_expended_to_interest_earned",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_income_to_total_income": {
+    "name": "Other income to total income",
+    "value": "other_income_to_total_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_expense_to_total_income": {
+    "name": "Operating expense to total income",
+    "value": "operating_expense_to_total_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_income_to_total_funds": {
+    "name": "Interest income to total funds",
+    "value": "interest_income_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_expended_to_total_funds": {
+    "name": "Interest expended to total funds",
+    "value": "interest_expended_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_interest_income_to_total_funds": {
+    "name": "Net interest income to total funds",
+    "value": "net_interest_income_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_interest_income_to_total_funds": {
+    "name": "Non interest income to total funds",
+    "value": "non_interest_income_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_expense_to_total_funds": {
+    "name": "Operating expense to total funds",
+    "value": "operating_expense_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_before_provisions_to_total_funds": {
+    "name": "Profit before provisions to total funds",
+    "value": "profit_before_provisions_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_profit_to_total_funds": {
+    "name": "Net profit to total funds",
+    "value": "net_profit_to_total_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_turnover": {
+    "name": "Loans turnover",
+    "value": "loans_turnover",
+    "has_offset": true,
+    "parameters": []
+  },
+  "advances_to_loan_funds_percentage": {
+    "name": "Advances to loan funds percentage",
+    "value": "advances_to_loan_funds_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_income_to_capital_employed_percentage": {
+    "name": "Total income to capital employed percentage",
+    "value": "total_income_to_capital_employed_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_expended_to_capital_employed_percentage": {
+    "name": "Interest expended to capital employed percentage",
+    "value": "interest_expended_to_capital_employed_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_assets_turnover_ratios": {
+    "name": "Total assets turnover ratios",
+    "value": "total_assets_turnover_ratios",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_profit_before_tax_and_extraordinary_items": {
+    "name": "Net profit before tax and extraordinary items",
+    "value": "net_profit_before_tax_and_extraordinary_items",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_net": {
+    "name": "Interest net",
+    "value": "interest_net",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_received_adjustments_operating_activities": {
+    "name": "Dividend received adjustments operating activities",
+    "value": "dividend_received_adjustments_operating_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pl_on_sales_of_assets": {
+    "name": "Pl on sales of assets",
+    "value": "pl_on_sales_of_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pl_on_sales_of_invest": {
+    "name": "Pl on sales of invest",
+    "value": "pl_on_sales_of_invest",
+    "has_offset": true,
+    "parameters": []
+  },
+  "provivions_and_wo_net": {
+    "name": "Provivions and wo net",
+    "value": "provivions_and_wo_net",
+    "has_offset": true,
+    "parameters": []
+  },
+  "pl_in_forex": {
+    "name": "Pl in forex",
+    "value": "pl_in_forex",
+    "has_offset": true,
+    "parameters": []
+  },
+  "fin_lease_and_rental_charges": {
+    "name": "Fin lease and rental charges",
+    "value": "fin_lease_and_rental_charges",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_adjustments_pbt_and_eo_items_operating_activities": {
+    "name": "Others adjustments pbt and extraordinary items operating activities",
+    "value": "others_adjustments_pbt_and_eo_items_operating_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_adjustments_pbt_and_extraordinary_items": {
+    "name": "Total adjustments pbt and extraordinary items",
+    "value": "total_adjustments_pbt_and_extraordinary_items",
+    "has_offset": true,
+    "parameters": []
+  },
+  "operating_profit_before_working_capital_changes": {
+    "name": "Operating profit before working capital changes",
+    "value": "operating_profit_before_working_capital_changes",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trade_and_other_receivables": {
+    "name": "Trade and other receivables",
+    "value": "trade_and_other_receivables",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trade_payables": {
+    "name": "Trade payables",
+    "value": "trade_payables",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_and_advances": {
+    "name": "Loans and advances",
+    "value": "loans_and_advances",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_stock_on_hire": {
+    "name": "Net stock on hire",
+    "value": "net_stock_on_hire",
+    "has_offset": true,
+    "parameters": []
+  },
+  "leased_assets_net_of_sale": {
+    "name": "Leased assets net of sale",
+    "value": "leased_assets_net_of_sale",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trade_bills_purchased": {
+    "name": "Trade bills purchased",
+    "value": "trade_bills_purchased",
+    "has_offset": true,
+    "parameters": []
+  },
+  "change_in_borrowing": {
+    "name": "Change in borrowing",
+    "value": "change_in_borrowing",
+    "has_offset": true,
+    "parameters": []
+  },
+  "change_in_deposits": {
+    "name": "Change in deposits",
+    "value": "change_in_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_adjustments_for_wcc_operating_activities": {
+    "name": "Others adjustments for working capital changes operating activities",
+    "value": "others_adjustments_for_wcc_operating_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_adjustments_op_before_working_capital_changes": {
+    "name": "Total adjustments op before working capital changes",
+    "value": "total_adjustments_op_before_working_capital_changes",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_generated_from_or_used_in_operations": {
+    "name": "Cash generated from or used in operations",
+    "value": "cash_generated_from_or_used_in_operations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_paidnet": {
+    "name": "Interest paidnet",
+    "value": "interest_paidnet",
+    "has_offset": true,
+    "parameters": []
+  },
+  "direct_taxes_paid": {
+    "name": "Direct taxes paid",
+    "value": "direct_taxes_paid",
+    "has_offset": true,
+    "parameters": []
+  },
+  "advance_tax_paid": {
+    "name": "Advance tax paid",
+    "value": "advance_tax_paid",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_cash_generated_from_or_used_in_operations": {
+    "name": "Others cash generated from or used in operations",
+    "value": "others_cash_generated_from_or_used_in_operations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_adjustmentscash_generated_from_or_used_in_operations": {
+    "name": "Total adjustmentscash generated from or used in operations",
+    "value": "total_adjustmentscash_generated_from_or_used_in_operations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_flow_before_extraordinary_items": {
+    "name": "Cash flow before extraordinary items",
+    "value": "cash_flow_before_extraordinary_items",
+    "has_offset": true,
+    "parameters": []
+  },
+  "excess_depreciation_w_or_b": {
+    "name": "Excess depreciation w or b",
+    "value": "excess_depreciation_w_or_b",
+    "has_offset": true,
+    "parameters": []
+  },
+  "premium_on_lease_of_land": {
+    "name": "Premium on lease of land",
+    "value": "premium_on_lease_of_land",
+    "has_offset": true,
+    "parameters": []
+  },
+  "payment_towards_vrs": {
+    "name": "Payment towards vrs",
+    "value": "payment_towards_vrs",
+    "has_offset": true,
+    "parameters": []
+  },
+  "prior_years_taxation": {
+    "name": "Prior years taxation",
+    "value": "prior_years_taxation",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gain_on_forex_exch_transactions": {
+    "name": "Gain on forex exch transactions",
+    "value": "gain_on_forex_exch_transactions",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_extraordinary_items_operating_activities": {
+    "name": "Others extraordinary items operating activities",
+    "value": "others_extraordinary_items_operating_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_extraordinary_items": {
+    "name": "Total extraordinary items",
+    "value": "total_extraordinary_items",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_cash_from_operating_activities": {
+    "name": "Net cash from operating activities",
+    "value": "net_cash_from_operating_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "purchased_of_fixed_assets": {
+    "name": "Purchased of fixed assets",
+    "value": "purchased_of_fixed_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sale_of_fixed_assets": {
+    "name": "Sale of fixed assets",
+    "value": "sale_of_fixed_assets",
+    "has_offset": true,
+    "parameters": []
+  },
+  "purchase_of_investments": {
+    "name": "Purchase of investments",
+    "value": "purchase_of_investments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "sale_of_investments": {
+    "name": "Sale of investments",
+    "value": "sale_of_investments",
+    "has_offset": true,
+    "parameters": []
+  },
+  "capital_wip": {
+    "name": "Capital wip",
+    "value": "capital_wip",
+    "has_offset": true,
+    "parameters": []
+  },
+  "capital_subsidy_received": {
+    "name": "Capital subsidy received",
+    "value": "capital_subsidy_received",
+    "has_offset": true,
+    "parameters": []
+  },
+  "investment_income": {
+    "name": "Investment income",
+    "value": "investment_income",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_received": {
+    "name": "Interest received",
+    "value": "interest_received",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_received_cash_flow_from_investing_activities": {
+    "name": "Dividend received cash flow from investing activities",
+    "value": "dividend_received_cash_flow_from_investing_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "investment_in_subsidiaires": {
+    "name": "Investment in subsidiaires",
+    "value": "investment_in_subsidiaires",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_to_subsidiaires": {
+    "name": "Loans to subsidiaires",
+    "value": "loans_to_subsidiaires",
+    "has_offset": true,
+    "parameters": []
+  },
+  "investment_in_group_companies": {
+    "name": "Investment in group companies",
+    "value": "investment_in_group_companies",
+    "has_offset": true,
+    "parameters": []
+  },
+  "issue_of_shares_on_acquisition_of_companies": {
+    "name": "Issue of shares on acquisition of companies",
+    "value": "issue_of_shares_on_acquisition_of_companies",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancellation_of_investment_in_companies_acquired": {
+    "name": "Cancellation of investment in companies acquired",
+    "value": "cancellation_of_investment_in_companies_acquired",
+    "has_offset": true,
+    "parameters": []
+  },
+  "acquisition_of_companies": {
+    "name": "Acquisition of companies",
+    "value": "acquisition_of_companies",
+    "has_offset": true,
+    "parameters": []
+  },
+  "inter_corporate_deposits": {
+    "name": "Inter corporate deposits",
+    "value": "inter_corporate_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_cash_flow_from_investing_activities": {
+    "name": "Others cash flow from investing activities",
+    "value": "others_cash_flow_from_investing_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_cash_used_in_investing_activities": {
+    "name": "Net cash used in investing activities",
+    "value": "net_cash_used_in_investing_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceeds_from_issue_of_shares_including_share_premium": {
+    "name": "Proceeds from issue of shares including share premium",
+    "value": "proceeds_from_issue_of_shares_including_share_premium",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceed_from_issue_of_debentures": {
+    "name": "Proceed from issue of debentures",
+    "value": "proceed_from_issue_of_debentures",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceed_from_0ther_long_term_borrowings": {
+    "name": "Proceed from other long term borrowings",
+    "value": "proceed_from_0ther_long_term_borrowings",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceed_from_bank_borrowings": {
+    "name": "Proceed from bank borrowings",
+    "value": "proceed_from_bank_borrowings",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceed_from_short_tem_borrowings": {
+    "name": "Proceed from short tem borrowings",
+    "value": "proceed_from_short_tem_borrowings",
+    "has_offset": true,
+    "parameters": []
+  },
+  "proceed_from_deposits": {
+    "name": "Proceed from deposits",
+    "value": "proceed_from_deposits",
+    "has_offset": true,
+    "parameters": []
+  },
+  "share_application_money": {
+    "name": "Share application money",
+    "value": "share_application_money",
+    "has_offset": true,
+    "parameters": []
+  },
+  "share_application_money_refund": {
+    "name": "Share application money refund",
+    "value": "share_application_money_refund",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_or_capital_investment_subsidy": {
+    "name": "Cash or capital investment subsidy",
+    "value": "cash_or_capital_investment_subsidy",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loans_from_a_corporate_body": {
+    "name": "Loans from a corporate body",
+    "value": "loans_from_a_corporate_body",
+    "has_offset": true,
+    "parameters": []
+  },
+  "on_redemption_of_debenture": {
+    "name": "On redemption of debenture",
+    "value": "on_redemption_of_debenture",
+    "has_offset": true,
+    "parameters": []
+  },
+  "of_the_long_tem_borrowings": {
+    "name": "Of the long tem borrowings",
+    "value": "of_the_long_tem_borrowings",
+    "has_offset": true,
+    "parameters": []
+  },
+  "of_the_short_term_borrowings": {
+    "name": "Of the short term borrowings",
+    "value": "of_the_short_term_borrowings",
+    "has_offset": true,
+    "parameters": []
+  },
+  "of_financial_liabilities": {
+    "name": "Of financial liabilities",
+    "value": "of_financial_liabilities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "dividend_paid": {
+    "name": "Dividend paid",
+    "value": "dividend_paid",
+    "has_offset": true,
+    "parameters": []
+  },
+  "shelter_assistance_reserve": {
+    "name": "Shelter assistance reserve",
+    "value": "shelter_assistance_reserve",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_cash_flow_from_financing_activities": {
+    "name": "Others cash flow from financing activities",
+    "value": "others_cash_flow_from_financing_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_cash_used_in_financing_activities": {
+    "name": "Net cash used in financing activities",
+    "value": "net_cash_used_in_financing_activities",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_increase_or_decrease_in_cash_and_cash_equivalent": {
+    "name": "Net increase or decrease in cash and cash equivalent",
+    "value": "net_increase_or_decrease_in_cash_and_cash_equivalent",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_and_cash_equivalents_at_beginning_of_the_year": {
+    "name": "Cash and cash equivalents at beginning of the year",
+    "value": "cash_and_cash_equivalents_at_beginning_of_the_year",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cash_and_cash_equivalents_at_end_of_the_year": {
+    "name": "Cash and cash equivalents at end of the year",
+    "value": "cash_and_cash_equivalents_at_end_of_the_year",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_paid": {
+    "name": "Interest paid",
+    "value": "interest_paid",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_bodies_corporate_shareholders": {
+    "name": "Foreign promoter and group bodies corporate shareholders",
+    "value": "foreign_promoter_and_group_bodies_corporate_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_bodies_corporate_number": {
+    "name": "Foreign promoter and group bodies corporate number",
+    "value": "foreign_promoter_and_group_bodies_corporate_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_bodies_corporate_percentage": {
+    "name": "Foreign promoter and group bodies corporate percentage",
+    "value": "foreign_promoter_and_group_bodies_corporate_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_individuals_shareholders": {
+    "name": "Foreign promoter and group individuals shareholders",
+    "value": "foreign_promoter_and_group_individuals_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_individuals_number": {
+    "name": "Foreign promoter and group individuals number",
+    "value": "foreign_promoter_and_group_individuals_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_promoter_and_group_individuals_percentage": {
+    "name": "Foreign promoter and group individuals percentage",
+    "value": "foreign_promoter_and_group_individuals_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_foreign_promoter_and_group_shareholders": {
+    "name": "Total foreign promoter and group shareholders",
+    "value": "total_foreign_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_foreign_promoter_and_group_number": {
+    "name": "Total foreign promoter and group number",
+    "value": "total_foreign_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_foreign_promoter_and_group_percentage": {
+    "name": "Total foreign promoter and group percentage",
+    "value": "total_foreign_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_indian_promoter_and_group_shareholders": {
+    "name": "Bodies corporate indian promoter and group shareholders",
+    "value": "bodies_corporate_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_indian_promoter_and_group_number": {
+    "name": "Bodies corporate indian promoter and group number",
+    "value": "bodies_corporate_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_indian_promoter_and_group_percentage": {
+    "name": "Bodies corporate indian promoter and group percentage",
+    "value": "bodies_corporate_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_indian_promoter_and_group_shareholders": {
+    "name": "Govt central or state indian promoter and group shareholders",
+    "value": "govt_central_or_state_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_indian_promoter_and_group_number": {
+    "name": "Govt central or state indian promoter and group number",
+    "value": "govt_central_or_state_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_indian_promoter_and_group_percentage": {
+    "name": "Govt central or state indian promoter and group percentage",
+    "value": "govt_central_or_state_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_relatives_indian_promoter_and_group_shareholders": {
+    "name": "Directors and relatives indian promoter and group shareholders",
+    "value": "directors_and_relatives_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_relatives_indian_promoter_and_group_number": {
+    "name": "Directors and relatives indian promoter and group number",
+    "value": "directors_and_relatives_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_relatives_indian_promoter_and_group_percentage": {
+    "name": "Directors and relatives indian promoter and group percentage",
+    "value": "directors_and_relatives_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_indian_promoter_and_group_shareholders": {
+    "name": "Financial institutions indian promoter and group shareholders",
+    "value": "financial_institutions_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_indian_promoter_and_group_number": {
+    "name": "Financial institutions indian promoter and group number",
+    "value": "financial_institutions_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_indian_promoter_and_group_percentage": {
+    "name": "Financial institutions indian promoter and group percentage",
+    "value": "financial_institutions_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_or_family_indian_promoter_and_group_shareholders": {
+    "name": "Individuals or family indian promoter and group shareholders",
+    "value": "individuals_or_family_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_or_family_indian_promoter_and_group_number": {
+    "name": "Individuals or family indian promoter and group number",
+    "value": "individuals_or_family_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_or_family_indian_promoter_and_group_percentage": {
+    "name": "Individuals or family indian promoter and group percentage",
+    "value": "individuals_or_family_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "partnership_firms_indian_promoter_and_group_shareholders": {
+    "name": "Partnership firms indian promoter and group shareholders",
+    "value": "partnership_firms_indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "partnership_firms_indian_promoter_and_group_number": {
+    "name": "Partnership firms indian promoter and group number",
+    "value": "partnership_firms_indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "partnership_firms_indian_promoter_and_group_percentage": {
+    "name": "Partnership firms indian promoter and group percentage",
+    "value": "partnership_firms_indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "persons_acting_in_concert_shareholders": {
+    "name": "Persons acting in concert shareholders",
+    "value": "persons_acting_in_concert_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "persons_acting_in_concert_number": {
+    "name": "Persons acting in concert number",
+    "value": "persons_acting_in_concert_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "persons_acting_in_concert_percentage": {
+    "name": "Persons acting in concert percentage",
+    "value": "persons_acting_in_concert_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_promoter_or_group_shareholders": {
+    "name": "Trusts promoter or group shareholders",
+    "value": "trusts_promoter_or_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_promoter_or_group_number": {
+    "name": "Trusts promoter or group number",
+    "value": "trusts_promoter_or_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_promoter_or_group_percentage": {
+    "name": "Trusts promoter or group percentage",
+    "value": "trusts_promoter_or_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_promoter_or_group_shareholders": {
+    "name": "Others promoter or group shareholders",
+    "value": "others_promoter_or_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_promoter_or_group_number": {
+    "name": "Others promoter or group number",
+    "value": "others_promoter_or_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_promoter_or_group_percentage": {
+    "name": "Others promoter or group percentage",
+    "value": "others_promoter_or_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_promoter_and_group_shareholders": {
+    "name": "Indian promoter and group shareholders",
+    "value": "indian_promoter_and_group_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_promoter_and_group_number": {
+    "name": "Indian promoter and group number",
+    "value": "indian_promoter_and_group_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_promoter_and_group_percentage": {
+    "name": "Indian promoter and group percentage",
+    "value": "indian_promoter_and_group_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_shareholders": {
+    "name": "Govt central or state shareholders",
+    "value": "govt_central_or_state_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_number": {
+    "name": "Govt central or state number",
+    "value": "govt_central_or_state_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "govt_central_or_state_percentage": {
+    "name": "Govt central or state percentage",
+    "value": "govt_central_or_state_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_shareholders": {
+    "name": "Clearing members shareholders",
+    "value": "clearing_members_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_number": {
+    "name": "Clearing members number",
+    "value": "clearing_members_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_percentage": {
+    "name": "Clearing members percentage",
+    "value": "clearing_members_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "corporate_bodies_shareholders": {
+    "name": "Corporate bodies shareholders",
+    "value": "corporate_bodies_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "corporate_bodies_number": {
+    "name": "Corporate bodies number",
+    "value": "corporate_bodies_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "corporate_bodies_percentage": {
+    "name": "Corporate bodies percentage",
+    "value": "corporate_bodies_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_institutions_shareholders": {
+    "name": "Foreign direct investments institutions shareholders",
+    "value": "foreign_direct_investments_institutions_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_institutions_number": {
+    "name": "Foreign direct investments institutions number",
+    "value": "foreign_direct_investments_institutions_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_institutions_percentage": {
+    "name": "Foreign direct investments institutions percentage",
+    "value": "foreign_direct_investments_institutions_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bank_shareholders": {
+    "name": "Foreign bank shareholders",
+    "value": "foreign_bank_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bank_number": {
+    "name": "Foreign bank number",
+    "value": "foreign_bank_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bank_percentage": {
+    "name": "Foreign bank percentage",
+    "value": "foreign_bank_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bodies_corporateorocbsorfbc_shareholders": {
+    "name": "Foreign bodies corporateorocbsorfbc shareholders",
+    "value": "foreign_bodies_corporateorocbsorfbc_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bodies_corporateorocbsorfbc_number": {
+    "name": "Foreign bodies corporateorocbsorfbc number",
+    "value": "foreign_bodies_corporateorocbsorfbc_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_bodies_corporateorocbsorfbc_percentage": {
+    "name": "Foreign bodies corporateorocbsorfbc percentage",
+    "value": "foreign_bodies_corporateorocbsorfbc_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_collaborators_shareholders": {
+    "name": "Foreign collaborators shareholders",
+    "value": "foreign_collaborators_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_collaborators_number": {
+    "name": "Foreign collaborators number",
+    "value": "foreign_collaborators_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_collaborators_percentage": {
+    "name": "Foreign collaborators percentage",
+    "value": "foreign_collaborators_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institutional_investors_shareholders": {
+    "name": "Foreign institutional investors shareholders",
+    "value": "foreign_institutional_investors_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institutional_investors_number": {
+    "name": "Foreign institutional investors number",
+    "value": "foreign_institutional_investors_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institutional_investors_percentage": {
+    "name": "Foreign institutional investors percentage",
+    "value": "foreign_institutional_investors_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_venture_capital_investors_shareholders": {
+    "name": "Foreign venture capital investors shareholders",
+    "value": "foreign_venture_capital_investors_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_venture_capital_investors_number": {
+    "name": "Foreign venture capital investors number",
+    "value": "foreign_venture_capital_investors_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_venture_capital_investors_percentage": {
+    "name": "Foreign venture capital investors percentage",
+    "value": "foreign_venture_capital_investors_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_institutions_shareholders": {
+    "name": "Others institutions shareholders",
+    "value": "others_institutions_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_institutions_number": {
+    "name": "Others institutions number",
+    "value": "others_institutions_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_institutions_percentage": {
+    "name": "Others institutions percentage",
+    "value": "others_institutions_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_or_banks_shareholders": {
+    "name": "Financial institutions or banks shareholders",
+    "value": "financial_institutions_or_banks_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_or_banks_number": {
+    "name": "Financial institutions or banks number",
+    "value": "financial_institutions_or_banks_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "financial_institutions_or_banks_percentage": {
+    "name": "Financial institutions or banks percentage",
+    "value": "financial_institutions_or_banks_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "insurance_companies_shareholders": {
+    "name": "Insurance companies shareholders",
+    "value": "insurance_companies_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "insurance_companies_number": {
+    "name": "Insurance companies number",
+    "value": "insurance_companies_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "insurance_companies_percentage": {
+    "name": "Insurance companies percentage",
+    "value": "insurance_companies_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "mutual_funds_or_uti_shareholders": {
+    "name": "Mutual funds or uti shareholders",
+    "value": "mutual_funds_or_uti_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "mutual_funds_or_uti_number": {
+    "name": "Mutual funds or uti number",
+    "value": "mutual_funds_or_uti_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "mutual_funds_or_uti_percentage": {
+    "name": "Mutual funds or uti percentage",
+    "value": "mutual_funds_or_uti_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_non_resident_or_foreign_shareholders": {
+    "name": "Individuals non resident or foreign shareholders",
+    "value": "individuals_non_resident_or_foreign_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_non_resident_or_foreign_number": {
+    "name": "Individuals non resident or foreign number",
+    "value": "individuals_non_resident_or_foreign_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_non_resident_or_foreign_percentage": {
+    "name": "Individuals non resident or foreign percentage",
+    "value": "individuals_non_resident_or_foreign_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_intransit_shareholders": {
+    "name": "Nsdl intransit shareholders",
+    "value": "nsdl_intransit_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_intransit_number": {
+    "name": "Nsdl intransit number",
+    "value": "nsdl_intransit_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_intransit_percentage": {
+    "name": "Nsdl intransit percentage",
+    "value": "nsdl_intransit_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_institutes_shareholders": {
+    "name": "Trusts institutes shareholders",
+    "value": "trusts_institutes_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_institutes_number": {
+    "name": "Trusts institutes number",
+    "value": "trusts_institutes_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trusts_institutes_percentage": {
+    "name": "Trusts institutes percentage",
+    "value": "trusts_institutes_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "venture_capital_funds_shareholders": {
+    "name": "Venture capital funds shareholders",
+    "value": "venture_capital_funds_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "venture_capital_funds_number": {
+    "name": "Venture capital funds number",
+    "value": "venture_capital_funds_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "venture_capital_funds_percentage": {
+    "name": "Venture capital funds percentage",
+    "value": "venture_capital_funds_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_institution_shareholders": {
+    "name": "Non promoter institution shareholders",
+    "value": "non_promoter_institution_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_institution_number": {
+    "name": "Non promoter institution number",
+    "value": "non_promoter_institution_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_institution_percentage": {
+    "name": "Non promoter institution percentage",
+    "value": "non_promoter_institution_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_shareholders": {
+    "name": "Bodies corporate shareholders",
+    "value": "bodies_corporate_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_number": {
+    "name": "Bodies corporate number",
+    "value": "bodies_corporate_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bodies_corporate_percentage": {
+    "name": "Bodies corporate percentage",
+    "value": "bodies_corporate_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_non_promoter_non_institution_shareholders": {
+    "name": "Clearing members non promoter non institution shareholders",
+    "value": "clearing_members_non_promoter_non_institution_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_non_promoter_non_institution_number": {
+    "name": "Clearing members non promoter non institution number",
+    "value": "clearing_members_non_promoter_non_institution_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "clearing_members_non_promoter_non_institution_percentage": {
+    "name": "Clearing members non promoter non institution percentage",
+    "value": "clearing_members_non_promoter_non_institution_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_their_relatives_shareholders": {
+    "name": "Directors and their relatives shareholders",
+    "value": "directors_and_their_relatives_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_their_relatives_number": {
+    "name": "Directors and their relatives number",
+    "value": "directors_and_their_relatives_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "directors_and_their_relatives_percentage": {
+    "name": "Directors and their relatives percentage",
+    "value": "directors_and_their_relatives_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "employees_shareholders": {
+    "name": "Employees shareholders",
+    "value": "employees_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "employees_number": {
+    "name": "Employees number",
+    "value": "employees_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "employees_percentage": {
+    "name": "Employees percentage",
+    "value": "employees_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "escrow_account_shareholders": {
+    "name": "Escrow account shareholders",
+    "value": "escrow_account_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "escrow_account_number": {
+    "name": "Escrow account number",
+    "value": "escrow_account_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "escrow_account_percentage": {
+    "name": "Escrow account percentage",
+    "value": "escrow_account_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_corporate_bodies_shareholders": {
+    "name": "Foreign corporate bodies shareholders",
+    "value": "foreign_corporate_bodies_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_corporate_bodies_number": {
+    "name": "Foreign corporate bodies number",
+    "value": "foreign_corporate_bodies_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_corporate_bodies_percentage": {
+    "name": "Foreign corporate bodies percentage",
+    "value": "foreign_corporate_bodies_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_shareholders": {
+    "name": "Foreign direct investments shareholders",
+    "value": "foreign_direct_investments_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_number": {
+    "name": "Foreign direct investments number",
+    "value": "foreign_direct_investments_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_direct_investments_percentage": {
+    "name": "Foreign direct investments percentage",
+    "value": "foreign_direct_investments_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nrisorforeign_individualsorforeign_nationals_shareholders": {
+    "name": "Nrisorforeign individualsorforeign nationals shareholders",
+    "value": "nrisorforeign_individualsorforeign_nationals_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nrisorforeign_individualsorforeign_nationals_number": {
+    "name": "Nrisorforeign individualsorforeign nationals number",
+    "value": "nrisorforeign_individualsorforeign_nationals_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nrisorforeign_individualsorforeign_nationals_percentage": {
+    "name": "Nrisorforeign individualsorforeign nationals percentage",
+    "value": "nrisorforeign_individualsorforeign_nationals_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "hindu_undivided_families_shareholders": {
+    "name": "Hindu undivided families shareholders",
+    "value": "hindu_undivided_families_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "hindu_undivided_families_number": {
+    "name": "Hindu undivided families number",
+    "value": "hindu_undivided_families_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "hindu_undivided_families_percentage": {
+    "name": "Hindu undivided families percentage",
+    "value": "hindu_undivided_families_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_non_promoter_non_institution_shareholders": {
+    "name": "Others non promoter non institution shareholders",
+    "value": "others_non_promoter_non_institution_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_non_promoter_non_institution_number": {
+    "name": "Others non promoter non institution number",
+    "value": "others_non_promoter_non_institution_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "others_non_promoter_non_institution_percentage": {
+    "name": "Others non promoter non institution percentage",
+    "value": "others_non_promoter_non_institution_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_public_shareholders": {
+    "name": "Indian public shareholders",
+    "value": "indian_public_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_public_number": {
+    "name": "Indian public number",
+    "value": "indian_public_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "indian_public_percentage": {
+    "name": "Indian public percentage",
+    "value": "indian_public_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_up_to_rs_1_lakh_shareholders": {
+    "name": "Individuals share capital up to rs 1 lakh shareholders",
+    "value": "individuals_share_capital_up_to_rs_1_lakh_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_up_to_rs_1_lakh_number": {
+    "name": "Individuals share capital up to rs 1 lakh number",
+    "value": "individuals_share_capital_up_to_rs_1_lakh_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_up_to_rs_1_lakh_percentage": {
+    "name": "Individuals share capital up to rs 1 lakh percentage",
+    "value": "individuals_share_capital_up_to_rs_1_lakh_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_in_excess_of_rs_1_lakh_sharehold": {
+    "name": "Individuals share capital in excess of rs 1 lakh sharehold",
+    "value": "individuals_share_capital_in_excess_of_rs_1_lakh_sharehold",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_in_excess_of_rs_1_lakh_number": {
+    "name": "Individuals share capital in excess of rs 1 lakh number",
+    "value": "individuals_share_capital_in_excess_of_rs_1_lakh_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "individuals_share_capital_in_excess_of_rs_1_lakh_percentag": {
+    "name": "Individuals share capital in excess of rs 1 lakh percentag",
+    "value": "individuals_share_capital_in_excess_of_rs_1_lakh_percentag",
+    "has_offset": true,
+    "parameters": []
+  },
+  "market_maker_shareholders": {
+    "name": "Market maker shareholders",
+    "value": "market_maker_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "market_maker_number": {
+    "name": "Market maker number",
+    "value": "market_maker_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "market_maker_percentage": {
+    "name": "Market maker percentage",
+    "value": "market_maker_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_transit_shareholders": {
+    "name": "Nsdl transit shareholders",
+    "value": "nsdl_transit_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_transit_number": {
+    "name": "Nsdl transit number",
+    "value": "nsdl_transit_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nsdl_transit_percentage": {
+    "name": "Nsdl transit percentage",
+    "value": "nsdl_transit_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "shares_in_transit_shareholders": {
+    "name": "Shares in transit shareholders",
+    "value": "shares_in_transit_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "shares_in_transit_number": {
+    "name": "Shares in transit number",
+    "value": "shares_in_transit_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "shares_in_transit_percentage": {
+    "name": "Shares in transit percentage",
+    "value": "shares_in_transit_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "societies_shareholders": {
+    "name": "Societies shareholders",
+    "value": "societies_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "societies_number": {
+    "name": "Societies number",
+    "value": "societies_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "societies_percentage": {
+    "name": "Societies percentage",
+    "value": "societies_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trust_and_foundation_shareholders": {
+    "name": "Trust and foundation shareholders",
+    "value": "trust_and_foundation_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trust_and_foundation_number": {
+    "name": "Trust and foundation number",
+    "value": "trust_and_foundation_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "trust_and_foundation_percentage": {
+    "name": "Trust and foundation percentage",
+    "value": "trust_and_foundation_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nora_shareholders": {
+    "name": "Nora shareholders",
+    "value": "nora_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nora_number": {
+    "name": "Nora number",
+    "value": "nora_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "nora_percentage": {
+    "name": "Nora percentage",
+    "value": "nora_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_non_institution_shareholders": {
+    "name": "Non promoter non institution shareholders",
+    "value": "non_promoter_non_institution_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_non_institution_number": {
+    "name": "Non promoter non institution number",
+    "value": "non_promoter_non_institution_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "non_promoter_non_institution_percentage": {
+    "name": "Non promoter non institution percentage",
+    "value": "non_promoter_non_institution_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "custodians_against_depository_receipts_shareholders": {
+    "name": "Custodians against depository receipts shareholders",
+    "value": "custodians_against_depository_receipts_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "custodians_against_depository_receipts_number": {
+    "name": "Custodians against depository receipts number",
+    "value": "custodians_against_depository_receipts_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "custodians_against_depository_receipts_percentage": {
+    "name": "Custodians against depository receipts percentage",
+    "value": "custodians_against_depository_receipts_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "grand_total_shareholders": {
+    "name": "Total shareholders",
+    "value": "grand_total_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "grand_total_number": {
+    "name": "Total number",
+    "value": "grand_total_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "grand_total_percentage": {
+    "name": "Total percentage",
+    "value": "grand_total_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreignpromoter_institutional_shareholders": {
+    "name": "Foreignpromoter institutional shareholders",
+    "value": "foreignpromoter_institutional_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreignpromoter_institutional_number": {
+    "name": "Foreignpromoter institutional number",
+    "value": "foreignpromoter_institutional_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreignpromoter_institutional_percentage": {
+    "name": "Foreignpromoter institutional percentage",
+    "value": "foreignpromoter_institutional_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "promoter_others_shareholders": {
+    "name": "Promoter others shareholders",
+    "value": "promoter_others_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "promoter_others_number": {
+    "name": "Promoter others number",
+    "value": "promoter_others_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "promoter_others_percentage": {
+    "name": "Promoter others percentage",
+    "value": "promoter_others_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institution_other_shareholders": {
+    "name": "Foreign institution other shareholders",
+    "value": "foreign_institution_other_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institution_other_number": {
+    "name": "Foreign institution other number",
+    "value": "foreign_institution_other_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_institution_other_percentage": {
+    "name": "Foreign institution other percentage",
+    "value": "foreign_institution_other_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_non_institution_other_shareholders": {
+    "name": "Foreign non institution other shareholders",
+    "value": "foreign_non_institution_other_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_non_institution_other_number": {
+    "name": "Foreign non institution other number",
+    "value": "foreign_non_institution_other_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "foreign_non_institution_other_percentage": {
+    "name": "Foreign non institution other percentage",
+    "value": "foreign_non_institution_other_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "adr_shareholders": {
+    "name": "Adr shareholders",
+    "value": "adr_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "adr_number": {
+    "name": "Adr number",
+    "value": "adr_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "adr_percentage": {
+    "name": "Adr percentage",
+    "value": "adr_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gdr_shareholders": {
+    "name": "Gdr shareholders",
+    "value": "gdr_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gdr_number": {
+    "name": "Gdr number",
+    "value": "gdr_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gdr_percentage": {
+    "name": "Gdr percentage",
+    "value": "gdr_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_custodians_shareholders": {
+    "name": "Other custodians shareholders",
+    "value": "other_custodians_shareholders",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_custodians_number": {
+    "name": "Other custodians number",
+    "value": "other_custodians_number",
+    "has_offset": true,
+    "parameters": []
+  },
+  "other_custodians_percentage": {
+    "name": "Other custodians percentage",
+    "value": "other_custodians_percentage",
+    "has_offset": true,
+    "parameters": []
+  },
+  "equity": {
+    "name": "Equity",
+    "value": "equity",
+    "has_offset": false,
+    "parameters": []
+  },
+  "reserves": {
+    "name": "Reserves",
+    "value": "reserves",
+    "has_offset": false,
+    "parameters": []
+  },
+  "dividend": {
+    "name": "Dividend",
+    "value": "dividend",
+    "has_offset": false,
+    "parameters": []
+  },
+  "yearly_pe_ratio": {
+    "name": "Yearly PE Ratio",
+    "value": "yearly_pe_ratio",
+    "has_offset": false,
+    "parameters": []
+  },
+  "yearly_pc_ratio": {
+    "name": "Yearly PC Ratio",
+    "value": "yearly_pc_ratio",
+    "has_offset": false,
+    "parameters": []
+  },
+  "sales_turnover": {
+    "name": "Sales Turnover[yearly]",
+    "value": "sales_turnover",
+    "has_offset": false,
+    "parameters": []
+  },
+  "net_profit": {
+    "name": "Net Profit[yearly]",
+    "value": "net_profit",
+    "has_offset": false,
+    "parameters": []
+  },
+  "var": {
+    "name": "Net Profit Variance[yr]",
+    "value": "var",
+    "has_offset": false,
+    "parameters": []
+  },
+  "net_profithy": {
+    "name": "Net Profit[quarter]",
+    "value": "net_profithy",
+    "has_offset": false,
+    "parameters": []
+  },
+  "net_profitvhy": {
+    "name": "Net Profit Variance[qr]",
+    "value": "net_profitvhy",
+    "has_offset": false,
+    "parameters": []
+  },
+  "earning_per_share": {
+    "name": "Earning Per Share[EPS]",
+    "value": "earning_per_share",
+    "has_offset": false,
+    "parameters": []
+  },
+  "p_earning_per_share": {
+    "name": "Prev Year EPS",
+    "value": "p_earning_per_share",
+    "has_offset": false,
+    "parameters": []
+  },
+  "full_year_cps": {
+    "name": "Cash Per Share[yr]",
+    "value": "full_year_cps",
+    "has_offset": false,
+    "parameters": []
+  },
+  "quarter_cps": {
+    "name": "Cash Per Share[qr]",
+    "value": "quarter_cps",
+    "has_offset": false,
+    "parameters": []
+  },
+  "month_cps": {
+    "name": "Cash per share[mt]",
+    "value": "month_cps",
+    "has_offset": false,
+    "parameters": []
+  },
+  "latest_quarter_sales": {
+    "name": "Net Sales[quarter]",
+    "value": "latest_quarter_sales",
+    "has_offset": false,
+    "parameters": []
+  },
+  "pvbv": {
+    "name": "Price to Book Value",
+    "value": "pvbv",
+    "has_offset": false,
+    "parameters": []
+  },
+  "networth": {
+    "name": "Networth",
+    "value": "networth",
+    "has_offset": false,
+    "parameters": []
+  },
+  "bval": {
+    "name": "BSE Value in lakhs",
+    "value": "bval",
+    "has_offset": false,
+    "parameters": []
+  },
+  "nval": {
+    "name": "NSE Value in lakhs",
+    "value": "nval",
+    "has_offset": false,
+    "parameters": []
+  },
+  "market_cap": {
+    "name": "Market Cap",
+    "value": "market_cap",
+    "has_offset": false,
+    "parameters": []
+  },
+  "latopm": {
+    "name": "Operating profit margin[yr]",
+    "value": "latopm",
+    "has_offset": false,
+    "parameters": []
+  },
+  "lathyopm": {
+    "name": "Operating profit margin[qr]",
+    "value": "lathyopm",
+    "has_offset": false,
+    "parameters": []
+  },
+  "latgpm": {
+    "name": "Gross profit margin",
+    "value": "latgpm",
+    "has_offset": false,
+    "parameters": []
+  },
+  "gross_block": {
+    "name": "Gross Block",
+    "value": "gross_block",
+    "has_offset": false,
+    "parameters": []
+  },
+  "totoloan": {
+    "name": "Total Loans",
+    "value": "totoloan",
+    "has_offset": false,
+    "parameters": []
+  },
+  "advance_given_by_bank": {
+    "name": "Advance Given By Bank",
+    "value": "advance_given_by_bank",
+    "has_offset": false,
+    "parameters": []
+  },
+  "net_profit_asset": {
+    "name": "Net non performing assets",
+    "value": "net_profit_asset",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_months_sales": {
+    "name": "TTM Sales",
+    "value": "trailing_twelve_months_sales",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_op": {
+    "name": "TTM Operating Profit",
+    "value": "trailing_twelve_month_op",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_months_opm": {
+    "name": "TTM Operating Profit margin",
+    "value": "trailing_twelve_months_opm",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_gp": {
+    "name": "TTM Gross profit",
+    "value": "trailing_twelve_month_gp",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_gpm": {
+    "name": "TTM Gross profit margin",
+    "value": "trailing_twelve_month_gpm",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_months_np": {
+    "name": "TTM Net profit",
+    "value": "trailing_twelve_months_np",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_months_npv": {
+    "name": "TTM Net profit Variance",
+    "value": "trailing_twelve_months_npv",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_eps": {
+    "name": "TTM EPS",
+    "value": "trailing_twelve_month_eps",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_pe": {
+    "name": "TTM PE",
+    "value": "trailing_twelve_month_pe",
+    "has_offset": false,
+    "parameters": []
+  },
+  "trailing_twelve_month_cps": {
+    "name": "TTM CPS",
+    "value": "trailing_twelve_month_cps",
+    "has_offset": false,
+    "parameters": []
+  },
+  "latest_ttmdepreciation": {
+    "name": "TTM Depreciation",
+    "value": "latest_ttmdepreciation",
+    "has_offset": false,
+    "parameters": []
+  },
+  "%_change": {
+    "name": "% Change",
+    "value": "%_change",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ha-open": {
+    "name": "HA-Open (Heikin-Ashi)",
+    "value": "ha-open",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ha-high": {
+    "name": "HA-High (Heikin-Ashi)",
+    "value": "ha-high",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ha-low": {
+    "name": "HA-Low (Heikin-Ashi)",
+    "value": "ha-low",
+    "has_offset": true,
+    "parameters": []
+  },
+  "ha-close": {
+    "name": "HA-Close (Heikin-Ashi)",
+    "value": "ha-close",
+    "has_offset": true,
+    "parameters": []
+  },
+  "cancelled_buy_orders_quantity:_": {
+    "name": "Cancelled Buy Orders Quantity ",
+    "value": "cancelled_buy_orders_quantity:_",
+    "has_offset": true,
+    "parameters": []
+  },
+  "bollinger_bands_%b": {
+    "name": "Bollinger Bands %b",
+    "value": "bollinger_bands_%b",
+    "has_offset": true,
+    "parameters": [
+      "20",
+      "2"
+    ]
+  },
+  "stoch_%d": {
+    "name": "Stochastic %d",
+    "value": "stoch_%d",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "3",
+      "3",
+      "3"
+    ]
+  },
+  "smi_%d": {
+    "name": "Smi %D (Stochastic Momentum Index)",
+    "value": "smi_%d",
+    "has_offset": true,
+    "parameters": [
+      "10",
+      "3",
+      "3",
+      "3"
+    ]
+  },
+  "slow_stochastic_%k": {
+    "name": "Slow Stochastic %K",
+    "value": "slow_stochastic_%k",
+    "has_offset": true,
+    "parameters": [
+      "14",
+      "3"
+    ]
+  },
+  "slow_stochastic_%d": {
+    "name": "Slow Stochastic %D",
+    "value": "slow_stochastic_%d",
+    "has_offset": true,
+    "parameters": [
+      "14",
+      "3"
+    ]
+  },
+  "fast_stochastic_%k": {
+    "name": "Fast Stochastic %K",
+    "value": "fast_stochastic_%k",
+    "has_offset": true,
+    "parameters": [
+      "14",
+      "3"
+    ]
+  },
+  "fast_stochastic_%d": {
+    "name": "Fast Stochastic %D",
+    "value": "fast_stochastic_%d",
+    "has_offset": true,
+    "parameters": [
+      "14",
+      "3"
+    ]
+  },
+  "interest/discount_on_advances/bills": {
+    "name": "Interest/discount on advances/bills",
+    "value": "interest/discount_on_advances/bills",
+    "has_offset": true,
+    "parameters": []
+  },
+  "interest_on_bal_with_rbi_&_other_inter_bank_funds": {
+    "name": "Interest on bal with rbi & other inter bank funds",
+    "value": "interest_on_bal_with_rbi_&_other_inter_bank_funds",
+    "has_offset": true,
+    "parameters": []
+  },
+  "power_&_fuel_cost": {
+    "name": "Power & fuel cost",
+    "value": "power_&_fuel_cost",
+    "has_offset": true,
+    "parameters": []
+  },
+  "selling_&_admin_expenses": {
+    "name": "Selling & admin expenses",
+    "value": "selling_&_admin_expenses",
+    "has_offset": true,
+    "parameters": []
+  },
+  "provisions_&_contingencies": {
+    "name": "Provisions & contingencies",
+    "value": "provisions_&_contingencies",
+    "has_offset": true,
+    "parameters": []
+  },
+  "development_&_construction_cost": {
+    "name": "Development & construction cost",
+    "value": "development_&_construction_cost",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_profit_after_minority_interest_&_pnl_assoco": {
+    "name": "Net profit after minority interest & pnl assoco",
+    "value": "net_profit_after_minority_interest_&_pnl_assoco",
+    "has_offset": true,
+    "parameters": []
+  },
+  "gross_profit/pbdt": {
+    "name": "Gross profit/pbdt",
+    "value": "gross_profit/pbdt",
+    "has_offset": true,
+    "parameters": []
+  },
+  "net_profit/reported_profit_after_tax": {
+    "name": "Net profit/reported profit after tax",
+    "value": "net_profit/reported_profit_after_tax",
+    "has_offset": true,
+    "parameters": []
+  },
+  "total_extraordinary_income/expense": {
+    "name": "Total extraordinary income/expense",
+    "value": "total_extraordinary_income/expense",
+    "has_offset": true,
+    "parameters": []
+  },
+  "deferred_tax_on_extraordinary_income/expense": {
+    "name": "Deferred tax on extraordinary income/expense",
+    "value": "deferred_tax_on_extraordinary_income/expense",
+    "has_offset": true,
+    "parameters": []
+  },
+  "acceptance_endorsements_&_other_obligations": {
+    "name": "Acceptance endorsements & other obligations",
+    "value": "acceptance_endorsements_&_other_obligations",
+    "has_offset": true,
+    "parameters": []
+  },
+  "tax_on_extra_ordinary_income/expense": {
+    "name": "Tax on extra ordinary income/expense",
+    "value": "tax_on_extra_ordinary_income/expense",
+    "has_offset": true,
+    "parameters": []
+  },
+  "profit_before_interest_depriciation_&_tax/pbidt": {
+    "name": "Profit before interest depriciation & tax/pbidt",
+    "value": "profit_before_interest_depriciation_&_tax/pbidt",
+    "has_offset": true,
+    "parameters": []
+  },
+  "loan_losses_&_provision": {
+    "name": "Loan losses & provision",
+    "value": "loan_losses_&_provision",
+    "has_offset": true,
+    "parameters": []
+  }
+}
